@@ -1,0 +1,5 @@
+package com.sboot.entity;
+
+public class ProductionUnit {
+
+}
